@@ -1,0 +1,11 @@
+.gitignore
+
+README.md
+
+readme.md
+
+*.DS_Store/
+
+**/__pycache__
+
+.venv/
