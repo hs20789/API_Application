@@ -14,7 +14,8 @@ __pycache__/
 *.pyc
 
 .vscode
-
+logs/
+*.log
 
 # ================================
 # Test & Tooling Cache

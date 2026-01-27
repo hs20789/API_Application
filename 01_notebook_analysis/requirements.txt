@@ -1,5 +1,0 @@
-logging
-httpx>=0.27.0
-backoff>=2.2.1
-ipykernel>=7.0.0
-pandas>=3.0.0
