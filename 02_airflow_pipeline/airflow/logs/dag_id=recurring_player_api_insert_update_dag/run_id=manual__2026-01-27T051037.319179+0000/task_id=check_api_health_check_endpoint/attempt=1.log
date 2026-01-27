@@ -1,0 +1,32 @@
+[2026-01-27T05:10:41.758+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-01-27T05:10:41.772+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: recurring_player_api_insert_update_dag.check_api_health_check_endpoint manual__2026-01-27T05:10:37.319179+00:00 [queued]>
+[2026-01-27T05:10:41.779+0000] {taskinstance.py:2603} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: recurring_player_api_insert_update_dag.check_api_health_check_endpoint manual__2026-01-27T05:10:37.319179+00:00 [queued]>
+[2026-01-27T05:10:41.781+0000] {taskinstance.py:2856} INFO - Starting attempt 1 of 1
+[2026-01-27T05:10:41.800+0000] {taskinstance.py:2879} INFO - Executing <Task(HttpOperator): check_api_health_check_endpoint> on 2026-01-27 05:10:37.319179+00:00
+[2026-01-27T05:10:41.811+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=738) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-01-27T05:10:41.813+0000] {standard_task_runner.py:72} INFO - Started process 740 to run task
+[2026-01-27T05:10:41.814+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'recurring_player_api_insert_update_dag', 'check_api_health_check_endpoint', 'manual__2026-01-27T05:10:37.319179+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/recurring_player_api_insert_update_dag.py', '--cfg-path', '/tmp/tmpmlzjbm0j']
+[2026-01-27T05:10:41.816+0000] {standard_task_runner.py:105} INFO - Job 5: Subtask check_api_health_check_endpoint
+[2026-01-27T05:10:41.870+0000] {task_command.py:467} INFO - Running <TaskInstance: recurring_player_api_insert_update_dag.check_api_health_check_endpoint manual__2026-01-27T05:10:37.319179+00:00 [running]> on host 6a0d31c45473
+[2026-01-27T05:10:41.970+0000] {taskinstance.py:3122} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='recurring_player_api_insert_update_dag' AIRFLOW_CTX_TASK_ID='check_api_health_check_endpoint' AIRFLOW_CTX_EXECUTION_DATE='2026-01-27T05:10:37.319179+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-27T05:10:37.319179+00:00'
+[2026-01-27T05:10:41.973+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-01-27T05:10:41.974+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-01-27T05:10:41.975+0000] {logging_mixin.py:190} INFO - Current task name:check_api_health_check_endpoint state:running start_date:2026-01-27 05:10:41.773349+00:00
+[2026-01-27T05:10:41.976+0000] {logging_mixin.py:190} INFO - Dag name:recurring_player_api_insert_update_dag and current dag run status:running
+[2026-01-27T05:10:41.977+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-01-27T05:10:41.978+0000] {http.py:173} INFO - Calling HTTP method
+[2026-01-27T05:10:41.994+0000] {base.py:84} INFO - Retrieving connection 'sportsworldcentral_url'
+[2026-01-27T05:10:42.005+0000] {base.py:84} INFO - Retrieving connection 'sportsworldcentral_url'
+[2026-01-27T05:10:42.405+0000] {recurring_player_api_insert_update_dag.py:10} INFO - Response status code: 200
+[2026-01-27T05:10:42.407+0000] {recurring_player_api_insert_update_dag.py:11} INFO - Response body: {"message":"API health check successful"}
+[2026-01-27T05:10:42.456+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-01-27T05:10:42.458+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=recurring_player_api_insert_update_dag, task_id=check_api_health_check_endpoint, run_id=manual__2026-01-27T05:10:37.319179+00:00, execution_date=20260127T051037, start_date=20260127T051041, end_date=20260127T051042
+[2026-01-27T05:10:42.471+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-01-27T05:10:42.472+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-01-27T05:10:42.473+0000] {logging_mixin.py:190} INFO - Dag name:recurring_player_api_insert_update_dag queued_at:2026-01-27 05:10:37.345777+00:00
+[2026-01-27T05:10:42.474+0000] {logging_mixin.py:190} INFO - Task hostname:6a0d31c45473 operator:HttpOperator
+[2026-01-27T05:10:42.526+0000] {local_task_job_runner.py:261} INFO - Task exited with return code 0
+[2026-01-27T05:10:42.564+0000] {taskinstance.py:3891} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-27T05:10:42.568+0000] {local_task_job_runner.py:240} INFO - ::endgroup::
