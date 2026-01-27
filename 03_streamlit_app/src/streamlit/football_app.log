@@ -1,0 +1,13 @@
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 403 Site Disabled"
+ERROR:__main__:Exception encountered: 'Response' object has no attribute 'txt'
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
+ERROR:__main__:Exception encountered: "['plyaer_id'] not in index"
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
+ERROR:__main__:Exception encountered: "['plyaer_id'] not in index"
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
+ERROR:__main__:Exception encountered: "['plyaer_id'] not in index"
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api-cl-hs-v2-czazbwf9bvencbe5.japaneast-01.azurewebsites.net/v0/teams/ "HTTP/1.1 200 OK"
